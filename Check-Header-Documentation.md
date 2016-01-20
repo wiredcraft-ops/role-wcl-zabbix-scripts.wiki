@@ -22,4 +22,4 @@ Username / Password can also added to url.
 
 In Zabbix Web UI:
 
-Create new template, for example: `Template HTTP Response Header`, Create item: `check-header[config_filename]`
+Create new template, for example: `Template HTTP Response Header`, Create item: `check-header[filename]`
