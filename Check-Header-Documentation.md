@@ -23,6 +23,8 @@ Username / Password can also added to url.
 In Zabbix Web UI:
 
 Create new template, for example: `Template HTTP Response Header`
-Create item: `check-header[filename.conf]`
-Create trigger:
+
+Create item, for each config file: `check-header[filename.conf]`
+
+Create trigger, for each config file:
  - name: `Cookie id is the same with last check result.` Expression: `{Template HTTP Response Header:check-header[filename.conf].diff(0)} = 0`
