@@ -1,0 +1,8 @@
+I added a custom script used for monitoring HTTP response header. It is in `templates/agent/scripts/check_header.py.j2`.
+
+It support features:
+
+- URL with either http (port 80) or https (port 443)
+- Define the ip address you connect to using this URL. (similar to editing hosts file)
+- Get HTTP response header line and support applying regular expression to it.
+- Multiple configuration files can be generated. They are defined in yaml file. Check list `check_header_config_list` in `defaults/main.yml`.
