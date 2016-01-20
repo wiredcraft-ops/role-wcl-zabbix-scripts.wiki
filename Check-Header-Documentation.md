@@ -9,7 +9,7 @@ It support features:
 
 Config items:
 check_header_config_list:
-- filename: `check_cookie.conf`
+- filename: `filename.conf`
 - content:
   - url: `https://www.google.com.hk`
   - ip: `127.0.0.1`
@@ -23,6 +23,6 @@ Username / Password can also added to url.
 In Zabbix Web UI:
 
 Create new template, for example: `Template HTTP Response Header`
-Create item: `check-header[filename]`
+Create item: `check-header[filename.conf]`
 Create trigger:
- - name: `Cookie id is the same with last check result.` Expression: `{Template HTTP Response Header:check-header[check_cookie.conf].diff(0)} = 0`
+ - name: `Cookie id is the same with last check result.` Expression: `{Template HTTP Response Header:check-header[filename.conf].diff(0)} = 0`
