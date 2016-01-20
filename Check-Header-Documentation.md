@@ -8,15 +8,18 @@ It support features:
 - Multiple configuration files can be generated. They are defined in yaml file. Check list `check_header_config_list` in `defaults/main.yml`.
 
 Config items:
-- url: https://www.google.com.hk
-- ip: 127.0.0.1
-- header_key: '^Set-Cookie[\w\W]+'
-- post_data: a=b&c=d
-- username: username
-- password: password
+check_header_config_list:
+- filename: check_cookie.conf
+- content:
+  - url: https://www.google.com.hk
+  - ip: 127.0.0.1
+  - header_key: '^Set-Cookie[\w\W]+'
+  - post_data: a=b&c=d
+  - username: username
+  - password: password
 
 Username / Password can also added to url.
 
 In Zabbix Web UI:
 
-Create new template, for example: `Template HTTP Response Header`, Create item: check-header[config_filename]
+Create new template, for example: `Template HTTP Response Header`, Create item: `check-header[config_filename]`
