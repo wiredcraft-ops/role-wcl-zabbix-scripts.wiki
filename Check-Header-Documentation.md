@@ -9,14 +9,14 @@ It support features:
 
 Config items:
 check_header_config_list:
-- filename: check_cookie.conf
+- filename: `check_cookie.conf`
 - content:
-  - url: https://www.google.com.hk
-  - ip: 127.0.0.1
-  - header_key: '^Set-Cookie[\w\W]+'
-  - post_data: a=b&c=d
-  - username: username
-  - password: password
+  - url: `https://www.google.com.hk`
+  - ip: `127.0.0.1`
+  - header_key: `'^Set-Cookie[\w\W]+'`
+  - post_data: `a=b&c=d`
+  - username: `username`
+  - password: `password`
 
 Username / Password can also added to url.
 
