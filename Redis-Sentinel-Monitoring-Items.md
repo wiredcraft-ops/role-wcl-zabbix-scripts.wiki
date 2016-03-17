@@ -1,4 +1,4 @@
-# Redis Monitoring Items
+# Redis Sentinel Monitoring Items
 
 ## Get Redis Sentinel Info Items:
 
