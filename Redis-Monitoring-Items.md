@@ -2,6 +2,9 @@
 
 ## Redis Sentinel Monitoring Items:
 
+This list can be obtained by issuing this command:
+`SENTINEL master master01`
+
 | Key                     | Sample Value                             |
 | ---                     | ---                                      |
 | name                    | master01                                 |
