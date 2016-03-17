@@ -3,7 +3,7 @@
 `python redis.py Key`
 
 This list can be obtained by issuing this command:
-`INFO`
+`INFO ALL`
 
 | Key                            | Sample Result                               |
 | ---                            | ---                                         |
