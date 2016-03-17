@@ -4,6 +4,9 @@
 
 `python redis-sentinel.py info Key`
 
+This list can be obtained by issuing this command:
+`INFO`
+
 | Key                           | Sample Value                                                           |
 | ---                           | ---                                                                    |
 | run_id                        | 24be406c1bdf13cf87b69c92d5594fd1a6ddf386                               |
