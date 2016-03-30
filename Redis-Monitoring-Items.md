@@ -151,7 +151,7 @@ This list can be obtained by issuing this command:
 | hz                            | 13                                                                     |
 | config_file                   | /etc/redis/sentinel_26379.conf                                         |
 | process_id                    | 3441                                                                   |
-| sentinel_masters              | 1                                                                      |
+| *sentinel_masters              | 1                                                                      |
 | arch_bits                     | 64                                                                     |
 | *uptime_in_seconds             | 20436                                                                  |
 | redis_git_dirty               | 0                                                                      |
