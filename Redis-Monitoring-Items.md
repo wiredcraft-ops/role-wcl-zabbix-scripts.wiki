@@ -138,7 +138,7 @@ This list can be obtained by issuing this command:
 | run_id                        | 24be406c1bdf13cf87b69c92d5594fd1a6ddf386                               |
 | redis_build_id                | efeedaf9ded0622e                                                       |
 | *redis_mode                    | sentinel                                                               |
-| *uptime_in_days                | 0                                                                      |
+| uptime_in_days                | 0                                                                      |
 | *multiplexing_api              | epoll                                                                  |
 | lru_clock                     | 15365454                                                               |
 | *redis_version                 | 3.0.7                                                                  |
@@ -153,7 +153,7 @@ This list can be obtained by issuing this command:
 | process_id                    | 3441                                                                   |
 | sentinel_masters              | 1                                                                      |
 | arch_bits                     | 64                                                                     |
-| uptime_in_seconds             | 20436                                                                  |
+| *uptime_in_seconds             | 20436                                                                  |
 | redis_git_dirty               | 0                                                                      |
 | *os                            | Linux 3.10.0-229.20.1.el7.x86_64 x86_64                                |
 | sentinel_scripts_queue_length | 0                                                                      |
@@ -177,7 +177,7 @@ This list can be obtained by issuing this command:
 | down-after-milliseconds | 5000                                     |
 | last-ok-ping-reply      | 274                                      |
 | last-ping-sent          | 0                                        |
-| role-reported           | master                                   |
+| *role-reported           | master                                   |
 | info-refresh            | 3790                                     |
 | flags                   | master                                   |
 | runid                   | 4ff8fb6d5626945f5c6e84ea8f9a7ddb4c8e0b53 |
